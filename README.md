@@ -11,6 +11,9 @@ Stars, letters, and Grand Stars which gate access to the different worlds are al
 ### What is needed to play this?
 A 121 star file is recommended. However, as long as the Grand Finale goal isn't chosen and the checks "The Star Festival" and "Grand Finale Purple Coins" are excluded, a 120 star file should work just fine. Because this is unmodded, either the Wii or the Switch version will work!
 
+##Important Information
+To allow for more flexibility with settings, there currently are no checks to make sure that item count is less than location count. Please, please, please check your settings in a solo generation before submitting them to a multiworld, especially if you plan to not use any of the additional sanities! Generally speaking, as long as you have one of ? coins or 1-ups enabled, you should be good, but please double check.
+
 ## Items
 ### Grand Stars
 These lock access to the different domes of the game. One will be given as a starting item, and they do count as Power Stars.
