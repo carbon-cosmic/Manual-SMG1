@@ -1,0 +1,265 @@
+{
+    "total_stars": {
+        "type": "itemgrid",
+        "h_alignment": "center",
+        "item_size": 40,
+        "item_margin": "4,4",
+        "rows": [
+            [
+                "power_star",
+                "power_star_(sweet_sweet_access)",
+                "power_star_(sling_pod_access)",
+                "power_star_(drip_drop_access)",
+                "power_star_(bigmouth_access)",
+                "power_star_(sand_spiral_access)",
+                "red_power_star",
+                "power_star_(snow_cap_access)",
+                "grand_star_(terrace_access)",
+                "grand_star_(fountain_access)"
+            ],
+            [
+                "grand_star_(kitchen_access)",
+                "grand_star_(bedroom_access)",
+                "grand_star_(engine_room_access)",
+                "grand_star_(garden_access)",
+                "grand_star_(purple_coins)",
+                "green_star",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ]
+    },
+    "letters": {
+        "type": "itemgrid",
+        "h_alignment": "center",
+        "item_size": 40,
+        "item_margin": "4,4",
+        "rows": [
+            [
+                "good_egg_luigi_letter",
+                "battlerock_luigi_letter",
+                "honeyhive_luigi_letter",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ]
+    },
+    "powerups": {
+        "type": "itemgrid",
+        "h_alignment": "center",
+        "item_size": 40,
+        "item_margin": "4,4",
+        "rows": [
+            [
+                "bee_mushroom",
+                "rainbow_star",
+                "boo_mushroom",
+                "ice_flower",
+                "fire_flower",
+                "spring_mushroom",
+                "red_star",
+                "",
+                "",
+                ""
+            ]
+        ]
+    },
+    "moves": {
+        "type": "itemgrid",
+        "h_alignment": "center",
+        "item_size": 40,
+        "item_margin": "4,4",
+        "rows": [
+            [
+                "ground_pound",
+                "spin",
+                "wall_jump",
+                "backflip",
+                "sideflip",
+                "triple_jump",
+                "long_jump",
+                "",
+                "",
+                ""
+            ]
+        ]
+    },
+    "mechanics": {
+        "type": "itemgrid",
+        "h_alignment": "center",
+        "item_size": 40,
+        "item_margin": "4,4",
+        "rows": [
+            [
+                "pull_stars",
+                "ray_surfing",
+                "koopa_shell",
+                "sling_pods",
+                "bob-ombs",
+                "cannon_permit",
+                "screwdriver",
+                "star_ball",
+                "bubble",
+                "floaty_fluff"
+            ],
+            [
+                "tornado_soaring",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ]
+    },
+    "purple_coins": {
+        "type": "itemgrid",
+        "h_alignment": "center",
+        "item_size": 40,
+        "item_margin": "4,4",
+        "rows": [
+            [
+                "gateway_purple_coin",
+                "good_egg_purple_coin",
+                "honeyhive_purple_coin",
+                "space_junk_purple_coin",
+                "battlerock_purple_coin",
+                "beach_bowl_purple_coin",
+                "ghostly_purple_coin",
+                "gusty_garden_purple_coin",
+                "freezeflame_purple_coin",
+                "dusty_dune_purple_coin"
+            ],
+            [
+                "gold_leaf_purple_coin",
+                "sea_slide_purple_coin",
+                "toy_time_purple_coin",
+                "deep_dark_purple_coin",
+                "dreadnought_purple_coin",
+                "melty_molten_purple_coin",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ]
+    },
+    "comet_medals": {
+        "type": "itemgrid",
+        "h_alignment": "center",
+        "item_size": 40,
+        "item_margin": "4,4",
+        "rows": [
+            [
+                "gateway_comet_medal",
+                "good_egg_comet_medal",
+                "honeyhive_comet_medal",
+                "space_junk_comet_medal",
+                "battlerock_comet_medal",
+                "deep_dark_comet_medal",
+                "beach_bowl_comet_medal",
+                "ghostly_comet_medal",
+                "gusty_garden_comet_medal",
+                "freezeflame_comet_medal"
+            ],
+            [
+                "dusty_dune_comet_medal",
+                "gold_leaf_comet_medal",
+                "sea_slide_comet_medal",
+                "toy_time_comet_medal",
+                "dreadnought_comet_medal",
+                "melty_molten_comet_medal",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ]
+    },
+    "prankster_comets": {
+        "type": "itemgrid",
+        "h_alignment": "center",
+        "item_size": 40,
+        "item_margin": "4,4",
+        "rows": [
+            [
+                "speedy_comets",
+                "cosmic_comets",
+                "daredevil_comets",
+                "fast-foe_comets",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ]
+    },
+    "tracker_items": {
+        "type": "array",
+        "orientation": "vertical",
+        "style": "wrap",
+        "content": [
+            {
+                "type": "layout",
+                "dropshadow": false,
+                "margin": 0,
+                "key": "total_stars"
+            },
+            {
+                "type": "layout",
+                "dropshadow": false,
+                "margin": 0,
+                "key": "letters"
+            },
+            {
+                "type": "layout",
+                "dropshadow": false,
+                "margin": 0,
+                "key": "powerups"
+            },
+            {
+                "type": "layout",
+                "dropshadow": false,
+                "margin": 0,
+                "key": "moves"
+            },
+            {
+                "type": "layout",
+                "dropshadow": false,
+                "margin": 0,
+                "key": "mechanics"
+            },
+            {
+                "type": "layout",
+                "dropshadow": false,
+                "margin": 0,
+                "key": "purple_coins"
+            },
+            {
+                "type": "layout",
+                "dropshadow": false,
+                "margin": 0,
+                "key": "comet_medals"
+            },
+            {
+                "type": "layout",
+                "dropshadow": false,
+                "margin": 0,
+                "key": "prankster_comets"
+            }
+        ]
+    }
+}

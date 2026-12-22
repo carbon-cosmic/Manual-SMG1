@@ -1,0 +1,596 @@
+[
+    {
+        "name": "Power Star",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/power_star.png",
+        "codes": "power_star",
+        "min_quantity": 0,
+        "max_quantity": 104
+    },
+    {
+        "name": "Power Star (Sweet Sweet Access)",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/power_star_(sweet_sweet_access).png",
+        "codes": "power_star_(sweet_sweet_access)"
+    },
+    {
+        "name": "Power Star (Sling Pod Access)",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/power_star_(sling_pod_access).png",
+        "codes": "power_star_(sling_pod_access)"
+    },
+    {
+        "name": "Power Star (Drip Drop Access)",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/power_star_(drip_drop_access).png",
+        "codes": "power_star_(drip_drop_access)"
+    },
+    {
+        "name": "Power Star (Bigmouth Access)",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/power_star_(bigmouth_access).png",
+        "codes": "power_star_(bigmouth_access)"
+    },
+    {
+        "name": "Power Star (Sand Spiral Access)",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/power_star_(sand_spiral_access).png",
+        "codes": "power_star_(sand_spiral_access)"
+    },
+    {
+        "name": "Red Power Star",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/red_power_star.png",
+        "codes": "red_power_star"
+    },
+    {
+        "name": "Power Star (Snow Cap Access)",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/power_star_(snow_cap_access).png",
+        "codes": "power_star_(snow_cap_access)"
+    },
+    {
+        "name": "Grand Star (Terrace Access)",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/grand_star_(terrace_access).png",
+        "codes": "grand_star_(terrace_access)"
+    },
+    {
+        "name": "Grand Star (Fountain Access)",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/grand_star_(fountain_access).png",
+        "codes": "grand_star_(fountain_access)"
+    },
+    {
+        "name": "Grand Star (Kitchen Access)",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/grand_star_(kitchen_access).png",
+        "codes": "grand_star_(kitchen_access)"
+    },
+    {
+        "name": "Grand Star (Bedroom Access)",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/grand_star_(bedroom_access).png",
+        "codes": "grand_star_(bedroom_access)"
+    },
+    {
+        "name": "Grand Star (Engine Room Access)",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/grand_star_(engine_room_access).png",
+        "codes": "grand_star_(engine_room_access)"
+    },
+    {
+        "name": "Grand Star (Garden Access)",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/grand_star_(garden_access).png",
+        "codes": "grand_star_(garden_access)"
+    },
+    {
+        "name": "Grand Star (Purple Comets)",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/grand_star_(purple_coins).png",
+        "codes": "grand_star_(purple_coins)"
+    },
+    {
+        "name": "Green Star",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/green_star.png",
+        "codes": "green_star",
+        "min_quantity": 0,
+        "max_quantity": 3
+    },
+    {
+        "name": "Good Egg Luigi Letter",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/good_egg_luigi_letter.png",
+        "codes": "good_egg_luigi_letter"
+    },
+    {
+        "name": "Battlerock Luigi Letter",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/battlerock_luigi_letter.png",
+        "codes": "battlerock_luigi_letter"
+    },
+    {
+        "name": "Honeyhive Luigi Letter",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/honeyhive_luigi_letter.png",
+        "codes": "honeyhive_luigi_letter"
+    },
+    {
+        "name": "Bee Mushroom",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/bee_mushroom.png",
+        "codes": "bee_mushroom"
+    },
+    {
+        "name": "Rainbow Star",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/rainbow_star.png",
+        "codes": "rainbow_star"
+    },
+    {
+        "name": "Boo Mushroom",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/boo_mushroom.png",
+        "codes": "boo_mushroom"
+    },
+    {
+        "name": "Ice Flower",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/ice_flower.png",
+        "codes": "ice_flower"
+    },
+    {
+        "name": "Fire Flower",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/fire_flower.png",
+        "codes": "fire_flower"
+    },
+    {
+        "name": "Spring Mushroom",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/spring_mushroom.png",
+        "codes": "spring_mushroom"
+    },
+    {
+        "name": "Red Star",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/red_star.png",
+        "codes": "red_star"
+    },
+    {
+        "name": "Ground Pound",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/ground_pound.png",
+        "codes": "ground_pound"
+    },
+    {
+        "name": "Spin",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/spin.png",
+        "codes": "spin"
+    },
+    {
+        "name": "Pull Stars",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/pull_stars.png",
+        "codes": "pull_stars"
+    },
+    {
+        "name": "Wall Jump",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/wall_jump.png",
+        "codes": "wall_jump"
+    },
+    {
+        "name": "Backflip",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/backflip.png",
+        "codes": "backflip"
+    },
+    {
+        "name": "Sideflip",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/sideflip.png",
+        "codes": "sideflip"
+    },
+    {
+        "name": "Triple Jump",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/triple_jump.png",
+        "codes": "triple_jump"
+    },
+    {
+        "name": "Ray Surfing",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/ray_surfing.png",
+        "codes": "ray_surfing"
+    },
+    {
+        "name": "Koopa Shell",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/koopa_shell.png",
+        "codes": "koopa_shell"
+    },
+    {
+        "name": "Sling Pods",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/sling_pods.png",
+        "codes": "sling_pods"
+    },
+    {
+        "name": "Bob-ombs",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/bob-ombs.png",
+        "codes": "bob-ombs"
+    },
+    {
+        "name": "Cannon Permit",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/cannon_permit.png",
+        "codes": "cannon_permit"
+    },
+    {
+        "name": "Screwdriver",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/screwdriver.png",
+        "codes": "screwdriver"
+    },
+    {
+        "name": "Star Ball",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/star_ball.png",
+        "codes": "star_ball"
+    },
+    {
+        "name": "Bubble",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/bubble.png",
+        "codes": "bubble"
+    },
+    {
+        "name": "Floaty Fluff",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/floaty_fluff.png",
+        "codes": "floaty_fluff"
+    },
+    {
+        "name": "Tornado Soaring",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/tornado_soaring.png",
+        "codes": "tornado_soaring"
+    },
+    {
+        "name": "Long Jump",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/long_jump.png",
+        "codes": "long_jump"
+    },
+    {
+        "name": "Gateway Purple Coin",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/gateway_purple_coin.png",
+        "codes": "gateway_purple_coin"
+    },
+    {
+        "name": "Good Egg Purple Coin",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/good_egg_purple_coin.png",
+        "codes": "good_egg_purple_coin",
+        "min_quantity": 0,
+        "max_quantity": 100
+    },
+    {
+        "name": "Honeyhive Purple Coin",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/honeyhive_purple_coin.png",
+        "codes": "honeyhive_purple_coin",
+        "min_quantity": 0,
+        "max_quantity": 100
+    },
+    {
+        "name": "Space Junk Purple Coin",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/space_junk_purple_coin.png",
+        "codes": "space_junk_purple_coin",
+        "min_quantity": 0,
+        "max_quantity": 100
+    },
+    {
+        "name": "Battlerock Purple Coin",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/battlerock_purple_coin.png",
+        "codes": "battlerock_purple_coin",
+        "min_quantity": 0,
+        "max_quantity": 100
+    },
+    {
+        "name": "Beach Bowl Purple Coin",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/beach_bowl_purple_coin.png",
+        "codes": "beach_bowl_purple_coin",
+        "min_quantity": 0,
+        "max_quantity": 100
+    },
+    {
+        "name": "Ghostly Purple Coin",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/ghostly_purple_coin.png",
+        "codes": "ghostly_purple_coin",
+        "min_quantity": 0,
+        "max_quantity": 149
+    },
+    {
+        "name": "Gusty Garden Purple Coin",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/gusty_garden_purple_coin.png",
+        "codes": "gusty_garden_purple_coin",
+        "min_quantity": 0,
+        "max_quantity": 150
+    },
+    {
+        "name": "Freezeflame Purple Coin",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/freezeflame_purple_coin.png",
+        "codes": "freezeflame_purple_coin",
+        "min_quantity": 0,
+        "max_quantity": 100
+    },
+    {
+        "name": "Dusty Dune Purple Coin",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/dusty_dune_purple_coin.png",
+        "codes": "dusty_dune_purple_coin",
+        "min_quantity": 0,
+        "max_quantity": 100
+    },
+    {
+        "name": "Gold Leaf Purple Coin",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/gold_leaf_purple_coin.png",
+        "codes": "gold_leaf_purple_coin",
+        "min_quantity": 0,
+        "max_quantity": 100
+    },
+    {
+        "name": "Sea Slide Purple Coin",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/sea_slide_purple_coin.png",
+        "codes": "sea_slide_purple_coin",
+        "min_quantity": 0,
+        "max_quantity": 100
+    },
+    {
+        "name": "Toy Time Purple Coin",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/toy_time_purple_coin.png",
+        "codes": "toy_time_purple_coin",
+        "min_quantity": 0,
+        "max_quantity": 150
+    },
+    {
+        "name": "Deep Dark Purple Coin",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/deep_dark_purple_coin.png",
+        "codes": "deep_dark_purple_coin",
+        "min_quantity": 0,
+        "max_quantity": 100
+    },
+    {
+        "name": "Dreadnought Purple Coin",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/dreadnought_purple_coin.png",
+        "codes": "dreadnought_purple_coin",
+        "min_quantity": 0,
+        "max_quantity": 100
+    },
+    {
+        "name": "Melty Molten Purple Coin",
+        "type": "consumable",
+        "loop": "true",
+        "img": "images/items/melty_molten_purple_coin.png",
+        "codes": "melty_molten_purple_coin",
+        "min_quantity": 0,
+        "max_quantity": 100
+    },
+    {
+        "name": "Gateway Comet Medal",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/gateway_comet_medal.png",
+        "codes": "gateway_comet_medal"
+    },
+    {
+        "name": "Good Egg Comet Medal",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/good_egg_comet_medal.png",
+        "codes": "good_egg_comet_medal"
+    },
+    {
+        "name": "Honeyhive Comet Medal",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/honeyhive_comet_medal.png",
+        "codes": "honeyhive_comet_medal"
+    },
+    {
+        "name": "Space Junk Comet Medal",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/space_junk_comet_medal.png",
+        "codes": "space_junk_comet_medal"
+    },
+    {
+        "name": "Battlerock Comet Medal",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/battlerock_comet_medal.png",
+        "codes": "battlerock_comet_medal"
+    },
+    {
+        "name": "Deep Dark Comet Medal",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/deep_dark_comet_medal.png",
+        "codes": "deep_dark_comet_medal"
+    },
+    {
+        "name": "Beach Bowl Comet Medal",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/beach_bowl_comet_medal.png",
+        "codes": "beach_bowl_comet_medal"
+    },
+    {
+        "name": "Ghostly Comet Medal",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/ghostly_comet_medal.png",
+        "codes": "ghostly_comet_medal"
+    },
+    {
+        "name": "Gusty Garden Comet Medal",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/gusty_garden_comet_medal.png",
+        "codes": "gusty_garden_comet_medal"
+    },
+    {
+        "name": "Freezeflame Comet Medal",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/freezeflame_comet_medal.png",
+        "codes": "freezeflame_comet_medal"
+    },
+    {
+        "name": "Dusty Dune Comet Medal",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/dusty_dune_comet_medal.png",
+        "codes": "dusty_dune_comet_medal"
+    },
+    {
+        "name": "Gold Leaf Comet Medal",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/gold_leaf_comet_medal.png",
+        "codes": "gold_leaf_comet_medal"
+    },
+    {
+        "name": "Sea Slide Comet Medal",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/sea_slide_comet_medal.png",
+        "codes": "sea_slide_comet_medal"
+    },
+    {
+        "name": "Toy Time Comet Medal",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/toy_time_comet_medal.png",
+        "codes": "toy_time_comet_medal"
+    },
+    {
+        "name": "Dreadnought Comet Medal",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/dreadnought_comet_medal.png",
+        "codes": "dreadnought_comet_medal"
+    },
+    {
+        "name": "Melty Molten Comet Medal",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/melty_molten_comet_medal.png",
+        "codes": "melty_molten_comet_medal"
+    },
+    {
+        "name": "Speedy Comets",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/speedy_comets.png",
+        "codes": "speedy_comets"
+    },
+    {
+        "name": "Cosmic Comets",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/cosmic_comets.png",
+        "codes": "cosmic_comets"
+    },
+    {
+        "name": "Daredevil Comets",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/daredevil_comets.png",
+        "codes": "daredevil_comets"
+    },
+    {
+        "name": "Fast-Foe Comets",
+        "type": "toggle",
+        "loop": "true",
+        "img": "images/items/fast-foe_comets.png",
+        "codes": "fast-foe_comets"
+    }
+]

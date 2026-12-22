@@ -1,0 +1,77 @@
+{
+  "1-Ups": {
+    "yaml_option": [
+      "one_up_sanity"
+    ],
+    "hidden": true
+  },
+  "? Coins": {
+    "yaml_option": [
+      "question_coinsanity"
+    ],
+    "hidden": true
+  },
+  "Life Mushrooms": {
+    "yaml_option": [
+      "life_shroomsanity"
+    ],
+    "hidden": true
+  },
+  "Luma Shops": {
+    "yaml_option": [
+      "luma_shopsanity"
+    ],
+    "hidden": true
+  },
+  "Purple Coin Locations": {
+    "yaml_option": [
+      "purple_coinsanity"
+    ],
+    "hidden": true
+  },
+  "Purple Coins": {
+    "yaml_option": [
+      "purple_coinsanity"
+    ],
+    "hidden": false
+  },
+  "Power Stars": {
+    "hidden": true
+  },
+  "Luigi": {
+    "yaml_option": [
+      "unlockable_luigi"
+    ],
+    "hidden": false
+  },
+  "Moves": {
+    "yaml_option": [
+      "movement_randomization"
+    ],
+    "hidden": false
+  },
+  "Power-Ups": {
+    "yaml_option": [
+      "powerup_randomization"
+    ],
+    "hidden": false
+  },
+  "Mechanics": {
+    "yaml_option": [
+      "mechanic_randomization"
+    ],
+    "hidden": false
+  },
+  "Comet Medals": {
+    "yaml_option": [
+      "comet_medal_items"
+    ],
+    "hidden": false
+  },
+  "Prankster Types": {
+    "yaml_option": [
+      "prankster_type_toggle"
+    ],
+    "hidden": true
+  }
+}

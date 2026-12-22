@@ -1,0 +1,280 @@
+[
+    {
+        "name": "_1UPsanity",
+        "type": "toggle",
+        "img": "images/options/1UPsanity.png",
+        "loop": true,
+        "codes": "1UPsanity"
+    },
+    {
+        "name": "Coinsanity",
+        "type": "toggle",
+        "img": "images/options/Coinsanity.png",
+        "loop": true,
+        "codes": "Coinsanity"
+    },
+    {
+        "name": "Comet_Medal_Items",
+        "type": "toggle",
+        "img": "images/options/Comet_Medal_Items.png",
+        "loop": true,
+        "codes": "Comet_Medal_Items"
+    },
+    {
+        "name": "Life_Shroomsanity",
+        "type": "toggle",
+        "img": "images/options/Life_Shroomsanity.png",
+        "loop": true,
+        "codes": "Life_Shroomsanity"
+    },
+    {
+        "name": "Luma_Shopsanity",
+        "type": "toggle",
+        "img": "images/options/Luma_Shopsanity.png",
+        "loop": true,
+        "codes": "Luma_Shopsanity"
+    },
+    {
+        "name": "Mechanic_Randomization",
+        "type": "toggle",
+        "img": "images/options/Mechanic_Randomization.png",
+        "loop": true,
+        "codes": "Mechanic_Randomization"
+    },
+    {
+        "name": "Movement_Randomization",
+        "type": "toggle",
+        "img": "images/options/Movement_Randomization.png",
+        "loop": true,
+        "codes": "Movement_Randomization"
+    },
+    {
+        "name": "Power_Star_Locations",
+        "type": "toggle",
+        "img": "images/options/Power_Star_Locations.png",
+        "loop": true,
+        "codes": "Power_Star_Locations"
+    },
+    {
+        "name": "Powerup_Randomization",
+        "type": "toggle",
+        "img": "images/options/Powerup_Randomization.png",
+        "loop": true,
+        "codes": "Powerup_Randomization"
+    },
+    {
+        "name": "Purple_Coinsanity",
+        "type": "toggle",
+        "img": "images/options/Purple_Coinsanity.png",
+        "loop": true,
+        "codes": "Purple_Coinsanity"
+    },
+    {
+        "name": "Unlockable_Luigi",
+        "type": "toggle",
+        "img": "images/options/Unlockable_Luigi.png",
+        "loop": true,
+        "codes": "Unlockable_Luigi"
+    },
+    {
+        "name": "Unlockable_Luigi",
+        "loop": true,
+        "codes": "Unlockable_Luigi",
+        "type": "toggle",
+        "img": "images/options/Unlockable_Luigi.png"
+    },
+    {
+        "name": "Logic_Difficulty",
+        "loop": true,
+        "codes": "Logic_Difficulty",
+        "inherit_codes": false,
+        "type": "progressive",
+        "allow_disabled": false,
+        "stages": [
+            {
+                "img": "images/options/Logic_Difficulty_easy.png",
+                "codes": "Logic_Difficulty_easy",
+                "inherit_codes": false,
+                "name": "easy"
+            },
+            {
+                "img": "images/options/Logic_Difficulty_normal.png",
+                "codes": "Logic_Difficulty_normal",
+                "inherit_codes": false,
+                "name": "normal"
+            },
+            {
+                "img": "images/options/Logic_Difficulty_hard.png",
+                "codes": "Logic_Difficulty_hard",
+                "inherit_codes": false,
+                "name": "hard"
+            }
+        ]
+    },
+    {
+        "name": "_1UPsanity",
+        "loop": true,
+        "codes": "_1UPsanity",
+        "type": "toggle",
+        "img": "images/options/_1UPsanity.png"
+    },
+    {
+        "name": "Life_Shroomsanity",
+        "loop": true,
+        "codes": "Life_Shroomsanity",
+        "type": "toggle",
+        "img": "images/options/Life_Shroomsanity.png"
+    },
+    {
+        "name": "Luma_Shopsanity",
+        "loop": true,
+        "codes": "Luma_Shopsanity",
+        "type": "toggle",
+        "img": "images/options/Luma_Shopsanity.png"
+    },
+    {
+        "name": "Coinsanity",
+        "loop": true,
+        "codes": "Coinsanity",
+        "type": "toggle",
+        "img": "images/options/Coinsanity.png"
+    },
+    {
+        "name": "Purple_Coinsanity",
+        "loop": true,
+        "codes": "Purple_Coinsanity",
+        "type": "toggle",
+        "img": "images/options/Purple_Coinsanity.png"
+    },
+    {
+        "name": "Power_Star_Locations",
+        "loop": true,
+        "codes": "Power_Star_Locations",
+        "type": "toggle",
+        "img": "images/options/Power_Star_Locations.png"
+    },
+    {
+        "name": "Movement_Randomization",
+        "loop": true,
+        "codes": "Movement_Randomization",
+        "inherit_codes": false,
+        "type": "progressive",
+        "allow_disabled": false,
+        "stages": [
+            {
+                "img": "images/options/Movement_Randomization_none.png",
+                "codes": "Movement_Randomization_none",
+                "inherit_codes": false,
+                "name": "none"
+            },
+            {
+                "img": "images/options/Movement_Randomization_spin_start.png",
+                "codes": "Movement_Randomization_spin_start",
+                "inherit_codes": false,
+                "name": "spin_start"
+            },
+            {
+                "img": "images/options/Movement_Randomization_spin_progressive.png",
+                "codes": "Movement_Randomization_spin_progressive",
+                "inherit_codes": false,
+                "name": "spin_progressive"
+            },
+            {
+                "img": "images/options/Movement_Randomization_spin_singular.png",
+                "codes": "Movement_Randomization_spin_singular",
+                "inherit_codes": false,
+                "name": "spin_singular"
+            }
+        ]
+    },
+    {
+        "name": "Progressive_Triple_Jump",
+        "loop": true,
+        "codes": "Progressive_Triple_Jump",
+        "type": "toggle",
+        "img": "images/options/Progressive_Triple_Jump.png"
+    },
+    {
+        "name": "Mechanic_Randomization",
+        "loop": true,
+        "codes": "Mechanic_Randomization",
+        "type": "toggle",
+        "img": "images/options/Mechanic_Randomization.png"
+    },
+    {
+        "name": "Powerup_Randomization",
+        "loop": true,
+        "codes": "Powerup_Randomization",
+        "type": "toggle",
+        "img": "images/options/Powerup_Randomization.png"
+    },
+    {
+        "name": "Power_Stars_Required_to_Unlock_The_Grand_Finale",
+        "loop": true,
+        "codes": "Power_Stars_Required_to_Unlock_The_Grand_Finale",
+        "type": "consumable",
+        "img": "images/options/Power_Stars_Required_to_Unlock_The_Grand_Finale.png",
+        "min_quantity": 1,
+        "max_quantity": 121
+    },
+    {
+        "name": "Galaxy_Generator_Star_Count",
+        "loop": true,
+        "codes": "Galaxy_Generator_Star_Count",
+        "type": "consumable",
+        "img": "images/options/Galaxy_Generator_Star_Count.png",
+        "min_quantity": 0,
+        "max_quantity": 121
+    },
+    {
+        "name": "Grand_Finale_Star_Count",
+        "loop": true,
+        "codes": "Grand_Finale_Star_Count",
+        "type": "consumable",
+        "img": "images/options/Grand_Finale_Star_Count.png",
+        "min_quantity": 0,
+        "max_quantity": 121
+    },
+    {
+        "name": "Comet_Medal_Items",
+        "loop": true,
+        "codes": "Comet_Medal_Items",
+        "type": "toggle",
+        "img": "images/options/Comet_Medal_Items.png"
+    },
+    {
+        "name": "Comet_Category_Items",
+        "loop": true,
+        "codes": "Comet_Category_Items",
+        "type": "toggle",
+        "img": "images/options/Comet_Category_Items.png"
+    },
+    {
+        "name": "Comet_Randomization",
+        "loop": true,
+        "codes": "Comet_Randomization",
+        "inherit_codes": false,
+        "type": "progressive",
+        "allow_disabled": false,
+        "stages": [
+            {
+                "img": "images/options/Comet_Randomization_off.png",
+                "codes": "Comet_Randomization_off",
+                "inherit_codes": false,
+                "name": "off"
+            },
+            {
+                "img": "images/options/Comet_Randomization_category.png",
+                "codes": "Comet_Randomization_category",
+                "inherit_codes": false,
+                "name": "category"
+            },
+            {
+                "img": "images/options/Comet_Randomization_combined.png",
+                "codes": "Comet_Randomization_combined",
+                "inherit_codes": false,
+                "name": "combined"
+            }
+        ]
+    }
+]

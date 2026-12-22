@@ -1,0 +1,1532 @@
+[
+ {
+  "name": "Power Star",
+  "count": 104,
+  "category": [
+    "Total Stars"
+  ],
+  "progression": true
+},
+  {
+    "name": "Power Star (Sweet Sweet Access)",
+    "count": 1,
+    "category": [
+      "Total Stars",
+      "Hungry Luma Stars"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Power Star (Sling Pod Access)",
+    "count": 1,
+    "category": [
+      "Total Stars",
+      "Hungry Luma Stars"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Power Star (Drip Drop Access)",
+    "count": 1,
+    "category": [
+      "Total Stars",
+      "Hungry Luma Stars"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Power Star (Bigmouth Access)",
+    "count": 1,
+    "category": [
+      "Total Stars",
+      "Hungry Luma Stars"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Power Star (Sand Spiral Access)",
+    "count": 1,
+    "category": [
+      "Total Stars",
+      "Hungry Luma Stars"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Power Star (Boo's Boneyard Access)",
+    "count": 1,
+    "category": [
+      "Total Stars",
+      "Hungry Luma Stars"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Power Star (Snow Cap Access)",
+    "count": 1,
+    "category": [
+      "Total Stars",
+      "Hungry Luma Stars"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Grand Star (Terrace Access)",
+    "count": 1,
+    "category": [
+      "Total Stars",
+      "Grand Stars"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Grand Star (Fountain Access)",
+    "count": 1,
+    "category": [
+      "Total Stars",
+      "Grand Stars"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Grand Star (Kitchen Access)",
+    "count": 1,
+    "category": [
+      "Total Stars",
+      "Grand Stars"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Grand Star (Bedroom Access)",
+    "count": 1,
+    "category": [
+      "Total Stars",
+      "Grand Stars"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Grand Star (Engine Room Access)",
+    "count": 1,
+    "category": [
+      "Total Stars",
+      "Grand Stars"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Grand Star (Garden Access)",
+    "count": 1,
+    "category": [
+      "Total Stars",
+      "Grand Stars"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Grand Star (Purple Comets)",
+    "count": 1,
+    "category": [
+      "Total Stars",
+      "Prankster Comets"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Green Star",
+    "count": 3,
+    "category": [
+      "Total Stars",
+      "Green Stars"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Good Egg Luigi Letter",
+    "count": 1,
+    "category": [
+      "Letters"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Battlerock Luigi Letter",
+    "count": 1,
+    "category": [
+      "Letters"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Honeyhive Luigi Letter",
+    "count": 1,
+    "category": [
+      "Letters"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Bee Mushroom",
+    "count": 1,
+    "category": [
+      "Powerups"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Rainbow Star",
+    "count": 1,
+    "category": [
+      "Powerups"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Boo Mushroom",
+    "count": 1,
+    "category": [
+      "Powerups"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Ice Flower",
+    "count": 1,
+    "category": [
+      "Powerups"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Fire Flower",
+    "count": 1,
+    "category": [
+      "Powerups"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Spring Mushroom",
+    "count": 1,
+    "category": [
+      "Powerups"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Red Star",
+    "count": 1,
+    "category": [
+      "Powerups"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Ground Pound",
+    "category": [
+      "Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Spin",
+    "category": [
+      "Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 2,
+    "name": "Progressive Spin",
+    "category": [
+      "Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Pull Stars",
+    "category": [
+      "Mechanics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Wall Jump",
+    "category": [
+      "Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Backflip",
+    "category": [
+      "Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Sideflip",
+    "category": [
+      "Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Triple Jump",
+    "category": [
+      "Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 2,
+    "name": "Progressive Triple Jump",
+    "category": [
+      "Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Ray Surfing",
+    "category": [
+      "Mechanics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Koopa Shell",
+    "category": [
+      "Mechanics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Sling Pods",
+    "category": [
+      "Mechanics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Bob-ombs",
+    "category": [
+      "Mechanics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Cannon Permit",
+    "category": [
+      "Mechanics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Screwdriver",
+    "category": [
+      "Mechanics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Star Ball",
+    "category": [
+      "Mechanics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Bubble",
+    "category": [
+      "Mechanics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Floaty Fluff",
+    "category": [
+      "Mechanics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Tornado Soaring",
+    "category": [
+      "Mechanics"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Long Jump",
+    "category": [
+      "Moves"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Luigi Character Unlock",
+    "category": [
+      "Luigi"
+    ],
+    "useful": true,
+      "requires": ""
+
+  },
+  {
+    "name": "Gateway Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Gateway PC": 1
+    }
+  },
+  {
+    "name": "Gateway Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Gateway PC": 5
+    }
+  },
+  {
+    "name": "Gateway Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Gateway PC": 10
+    }
+  },
+  {
+    "name": "Gateway Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Gateway PC": 20
+    }
+  },
+  {
+    "name": "Gateway Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Gateway PC": 100
+    }
+  },
+  {
+    "name": "Good Egg Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Good Egg PC": 1
+    }
+  },
+  {
+    "name": "Good Egg Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Good Egg PC": 5
+    }
+  },
+  {
+    "name": "Good Egg Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Good Egg PC": 10
+    }
+  },
+  {
+    "name": "Good Egg Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Good Egg PC": 20
+    }
+  },
+  {
+    "name": "Good Egg Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Good Egg PC": 100
+    }
+  },
+  {
+    "name": "Honeyhive Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Honeyhive PC": 1
+    }
+  },
+  {
+    "name": "Honeyhive Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Honeyhive PC": 5
+    }
+  },
+  {
+    "name": "Honeyhive Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Honeyhive PC": 10
+    }
+  },
+  {
+    "name": "Honeyhive Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Honeyhive PC": 20
+    }
+  },
+  {
+    "name": "Honeyhive Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Honeyhive PC": 100
+    }
+  },
+  {
+    "name": "Space Junk Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Space Junk PC": 1
+    }
+  },
+  {
+    "name": "Space Junk Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Space Junk PC": 5
+    }
+  },
+  {
+    "name": "Space Junk Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Space Junk PC": 10
+    }
+  },
+  {
+    "name": "Space Junk Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Space Junk PC": 20
+    }
+  },
+  {
+    "name": "Space Junk Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Space Junk PC": 100
+    }
+  },
+  {
+    "name": "Battlerock Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Battlerock PC": 1
+    }
+  },
+  {
+    "name": "Battlerock Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Battlerock PC": 5
+    }
+  },
+  {
+    "name": "Battlerock Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Battlerock PC": 10
+    }
+  },
+  {
+    "name": "Battlerock Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Battlerock PC": 20
+    }
+  },
+  {
+    "name": "Battlerock Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Battlerock PC": 100
+    }
+  },
+  {
+    "name": "Beach Bowl Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Beach Bowl PC": 1
+    }
+  },
+  {
+    "name": "Beach Bowl Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Beach Bowl PC": 5
+    }
+  },
+  {
+    "name": "Beach Bowl Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Beach Bowl PC": 10
+    }
+  },
+  {
+    "name": "Beach Bowl Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Beach Bowl PC": 20
+    }
+  },
+  {
+    "name": "Beach Bowl Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Beach Bowl PC": 100
+    }
+  },
+  {
+    "name": "Ghostly Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Ghostly PC": 1
+    }
+  },
+  {
+    "name": "Ghostly Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Ghostly PC": 5
+    }
+  },
+  {
+    "name": "Ghostly Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Ghostly PC": 10
+    }
+  },
+  {
+    "name": "Ghostly Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Ghostly PC": 20
+    }
+  },
+  {
+    "name": "Ghostly Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Ghostly PC": 100
+    }
+  },
+  {
+    "name": "Gusty Garden Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Gusty Garden PC": 1
+    }
+  },
+  {
+    "name": "Gusty Garden Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Gusty Garden PC": 5
+    }
+  },
+  {
+    "name": "Gusty Garden Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Gusty Garden PC": 10
+    }
+  },
+  {
+    "name": "Gusty Garden Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Gusty Garden PC": 20
+    }
+  },
+  {
+    "name": "Gusty Garden Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Gusty Garden PC": 100
+    }
+  },
+  {
+    "name": "Freezeflame Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Freezeflame PC": 1
+    }
+  },
+  {
+    "name": "Freezeflame Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Freezeflame PC": 5
+    }
+  },
+  {
+    "name": "Freezeflame Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Freezeflame PC": 10
+    }
+  },
+  {
+    "name": "Freezeflame Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Freezeflame PC": 20
+    }
+  },
+  {
+    "name": "Freezeflame Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Freezeflame PC": 100
+    }
+  },
+  
+  {
+    "name": "Dusty Dune Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Dusty Dune PC": 1
+    }
+  },
+  {
+    "name": "Dusty Dune Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Dusty Dune PC": 5
+    }
+  },
+  {
+    "name": "Dusty Dune Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Dusty Dune PC": 10
+    }
+  },
+  {
+    "name": "Dusty Dune Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Dusty Dune PC": 20
+    }
+  },
+  {
+    "name": "Dusty Dune Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Dusty Dune PC": 100
+    }
+  },
+  {
+    "name": "Gold Leaf Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Gold Leaf PC": 1
+    }
+  },
+  {
+    "name": "Gold Leaf Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Gold Leaf PC": 5
+    }
+  },
+  {
+    "name": "Gold Leaf Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Gold Leaf PC": 10
+    }
+  },
+  {
+    "name": "Gold Leaf Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Gold Leaf PC": 20
+    }
+  },
+  {
+    "name": "Gold Leaf Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Gold Leaf PC": 100
+    }
+  },
+  {
+    "name": "Sea Slide Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Sea Slide PC": 1
+    }
+  },
+  {
+    "name": "Sea Slide Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Sea Slide PC": 5
+    }
+  },
+  {
+    "name": "Sea Slide Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Sea Slide PC": 10
+    }
+  },
+  {
+    "name": "Sea Slide Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Sea Slide PC": 20
+    }
+  },
+  {
+    "name": "Sea Slide Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Sea Slide PC": 100
+    }
+  },
+  {
+    "name": "Toy Time Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Toy Time PC": 1
+    }
+  },
+  {
+    "name": "Toy Time Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Toy Time PC": 5
+    }
+  },
+  {
+    "name": "Toy Time Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Toy Time PC": 10
+    }
+  },
+  {
+    "name": "Toy Time Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Toy Time PC": 20
+    }
+  },
+  {
+    "name": "Toy Time Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Toy Time PC": 100
+    }
+  },
+  {
+    "name": "Deep Dark Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Deep Dark PC": 1
+    }
+  },
+  {
+    "name": "Deep Dark Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Deep Dark PC": 5
+    }
+  },
+  {
+    "name": "Deep Dark Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Deep Dark PC": 10
+    }
+  },
+  {
+    "name": "Deep Dark Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Deep Dark PC": 20
+    }
+  },
+  {
+    "name": "Deep Dark Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Deep Dark PC": 100
+    }
+  },
+  {
+    "name": "Dreadnought Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Dreadnought PC": 1
+    }
+  },
+  {
+    "name": "Dreadnought Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Dreadnought PC": 5
+    }
+  },
+  {
+    "name": "Dreadnought Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Dreadnought PC": 10
+    }
+  },
+  {
+    "name": "Dreadnought Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Dreadnought PC": 20
+    }
+  },
+  {
+    "name": "Dreadnought Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Dreadnought PC": 100
+    }
+  },
+  {
+    "name": "Melty Molten Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Melty Molten PC": 1
+    }
+  },
+  {
+    "name": "Melty Molten Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Melty Molten PC": 5
+    }
+  },
+  {
+    "name": "Melty Molten Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Melty Molten PC": 10
+    }
+  },
+  {
+    "name": "Melty Molten Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Melty Molten PC": 20
+    }
+  },
+  {
+    "name": "Melty Molten Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Melty Molten PC": 100
+    }
+  },
+  {
+    "name": "Grand Finale Purple Coin",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Grand Finale PC": 1
+    }
+  },
+  {
+    "name": "Grand Finale Purple Coin Bundle - 5",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Grand Finale PC": 5
+    }
+  },
+  {
+    "name": "Grand Finale Purple Coin Bundle - 10",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Grand Finale PC": 10
+    }
+  },
+  {
+    "name": "Grand Finale Purple Coin Bundle - 20",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Grand Finale PC": 20
+    }
+  },
+
+  {
+    "name": "Grand Finale Purple Coin Bundle - 100",
+    "count": 1,
+    "category": [
+      "Purple Coins"
+    ],
+    "progression_skip_balancing": true,
+    "value": {
+      "Grand Finale PC": 100
+    }
+  },
+
+  {
+    "name": "1-Up",
+    "count": 1,
+    "category": [
+      "Filler"
+    ],
+    "progression": false,
+    "useful": false
+  },
+  {
+    "name": "Life Mushroom",
+    "count": 1,
+    "category": [
+      "Filler"
+    ],
+    "progression": false,
+    "useful": false
+  },
+  {
+    "name": "Star Bits",
+    "count": 1,
+    "category": [
+      "Filler"
+    ],
+    "progression": false,
+    "useful": false
+  },
+  {
+    "name": "Gateway Comet Medal",
+    "count": 1,
+    "category": [
+      "Comet Medals"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Good Egg Comet Medal",
+    "count": 1,
+    "category": [
+      "Comet Medals"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Honeyhive Comet Medal",
+    "count": 1,
+    "category": [
+      "Comet Medals"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Space Junk Comet Medal",
+    "count": 1,
+    "category": [
+      "Comet Medals"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Battlerock Comet Medal",
+    "count": 1,
+    "category": [
+      "Comet Medals"
+    ],
+    "progression": true
+  },
+   {
+    "name": "Deep Dark Comet Medal",
+    "count": 1,
+    "category": [
+      "Comet Medals"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Beach Bowl Comet Medal",
+    "count": 1,
+    "category": [
+      "Comet Medals"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Ghostly Comet Medal",
+    "count": 1,
+    "category": [
+      "Comet Medals"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Gusty Garden Comet Medal",
+    "count": 1,
+    "category": [
+      "Comet Medals"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Freezeflame Comet Medal",
+    "count": 1,
+    "category": [
+      "Comet Medals"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Dusty Dune Comet Medal",
+    "count": 1,
+    "category": [
+      "Comet Medals"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Gold Leaf Comet Medal",
+    "count": 1,
+    "category": [
+      "Comet Medals"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Sea Slide Comet Medal",
+    "count": 1,
+    "category": [
+      "Comet Medals"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Toy Time Comet Medal",
+    "count": 1,
+    "category": [
+      "Comet Medals"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Dreadnought Comet Medal",
+    "count": 1,
+    "category": [
+      "Comet Medals"
+    ],
+    "progression": true
+  },
+  {
+    "name": "Melty Molten Comet Medal",
+    "count": 1,
+    "category": [
+      "Comet Medals"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Speedy Comets",
+    "category": [
+      "Prankster Comets",
+      "Prankster Types"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Cosmic Comets",
+    "category": [
+      "Prankster Comets",
+      "Prankster Types"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Daredevil Comets",
+    "category": [
+      "Prankster Comets",
+      "Prankster Types"
+    ],
+    "progression": true
+  },
+  {
+    "count": 1,
+    "name": "Fast Foe Comets",
+    "category": [
+      "Prankster Comets",
+      "Prankster Types"
+    ],
+    "progression": true
+  },
+  {
+    "name": "All Prankster Comets",
+    "count": 1,
+    "category": [
+      "Prankster Comets"
+    ],
+    "progression": true
+  }
+]

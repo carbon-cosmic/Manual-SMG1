@@ -1,0 +1,251 @@
+[
+  {
+    "name": "Has Ground Spin",
+    "requires": "{OptAll(|Spin| and |Progressive Spin|)} or {YamlCompare(movement_randomization == 1)}"
+  },
+  {
+    "name": "Has Air Spin",
+    "requires": "{OptAll(|Spin| and |Progressive Spin:2|)} or ({OptOne(|Progressive Spin|)} and {YamlCompare(movement_randomization == 1)})"
+  },
+  {
+    "name": "Can Back or Sideflip",
+    "requires": "|Has Backflip| or |Has Sideflip|"
+  },
+  {
+    "name": "Has Backflip",
+    "requires": "{OptOne(|Backflip|)}"
+  },
+  {
+    "name": "Has Sideflip",
+    "requires": "{OptOne(|Sideflip|)}"
+  },
+  {
+    "name": "Has Wall Jump",
+    "requires": "{OptOne(|Wall Jump|)}"
+  },
+  {
+    "name": "Can Wall Spin",
+    "requires": "|Has Air Spin| and |Has Wall Jump|"
+  },
+  {
+    "name": "Has Ground Pound",
+    "requires": "{OptOne(|Ground Pound|)}"
+  },
+  {
+    "name": "Has Long Jump",
+    "requires": "{OptOne(|Long Jump|)}"
+  },
+  {
+    "name": "Can Long Spin",
+    "requires": "|Has Long Jump| and |Has Air Spin|"
+  },
+  {
+    "name": "Has Double Jump",
+    "requires": "{OptAll(|Triple Jump| and |Progressive Triple Jump|)}"
+  },
+  {
+    "name": "Has Triple Jump",
+    "requires": "{OptAll(|Triple Jump| and |Progressive Triple Jump:2|)}"
+  },
+  {
+    "name": "Has Bee",
+    "requires": "{OptOne(|Bee Mushroom|)}"
+  },
+  {
+    "name": "Has Boo",
+    "requires": "{OptOne(|Boo Mushroom|)}"
+  },
+  {
+    "name": "Has Spring",
+    "requires": "{OptOne(|Spring Mushroom|)}"
+  },
+  {
+    "name": "Has Fire",
+    "requires": "{OptOne(|Fire Flower|)}"
+  },
+  {
+    "name": "Has Ice",
+    "requires": "{OptOne(|Ice Flower|)}"
+  },
+  {
+    "name": "Has Red Star",
+    "requires": "{OptOne(|Red Star|)}"
+  },
+  {
+    "name": "Has Rainbow Star",
+    "requires": "{OptOne(|Rainbow Star|)}"
+  },
+  {
+    "name": "Bee Crystals",
+    "requires": "|Has Bee| and |Can Break Crates|"
+  },
+  {
+    "name": "Boo Crystals",
+    "requires": "|Has Boo| and |Can Break Crates|"
+  },
+  {
+    "name": "Spring Crystals",
+    "requires": "|Has Spring| and |Can Break Crates|"
+  },
+  {
+    "name": "Fire Crystals",
+    "requires": "|Has Fire| and |Can Break Crates|"
+  },
+  {
+    "name": "Ice Crystals",
+    "requires": "|Has Ice| and |Can Break Crates|"
+  },
+  {
+    "name": "Red Crystals",
+    "requires": "|Has Red Star| and |Can Break Crates|"
+  },
+  {
+    "name": "Has Star Ball",
+    "requires": "{OptOne(|Star Ball|)}"
+  },
+  {
+    "name": "Has Ray Surfing",
+    "requires": "{OptOne(|Ray Surfing|)}"
+  },
+  {
+    "name": "Has Bubble",
+    "requires": "{OptOne(|Bubble|)}"
+  },
+  {
+    "name": "Has Koopa Shell",
+    "requires": "{OptOne(|Koopa Shell|)}"
+  },
+  {
+    "name": "Has Bob-ombs",
+    "requires": "{OptOne(|Bob-ombs|)}"
+  },
+  {
+    "name": "Has Pull Stars",
+    "requires": "{OptOne(|Pull Stars|)}"
+  },
+  {
+    "name": "Has Sling Pods",
+    "requires": "{OptOne(|Sling Pods|)}"
+  },
+  {
+    "name": "Has Cannon Permit",
+    "requires": "{OptOne(|Cannon Permit|)}"
+  },
+  {
+    "name": "Has Screwdriver",
+    "requires": "{OptOne(|Screwdriver|)}"
+  },
+  {
+    "name": "Has Tornado Soaring",
+    "requires": "{OptOne(|Tornado Soaring|)}"
+  },
+  {
+    "name": "Has Floaty Fluff",
+    "requires": "{OptOne(|Floaty Fluff|)}"
+  },
+  {
+    "name": "Can Use Floaty Fluff",
+    "requires": "|Has Ground Spin| and |Has Floaty Fluff|"
+  },
+  {
+    "name": "Has Speedy Comets",
+    "requires": "{OptAll(|Speedy Comets| and |All Prankster Comets|)}"
+  },
+  {
+    "name": "Has Daredevil Comets",
+    "requires": "{OptAll(|Daredevil Comets| and |All Prankster Comets|)}"
+  },
+  {
+    "name": "Has Cosmic Comets",
+    "requires": "{OptAll(|Cosmic Comets| and |All Prankster Comets|)}"
+  },
+  {
+    "name": "Has Fast Foe Comets",
+    "requires": "{OptAll(|Fast Foe Comets| and |All Prankster Comets|)}"
+  },
+  {
+    "name": "Has Purple Comets",
+    "requires": "|Grand Star (Purple Comets)|"
+  },
+  {
+    "name": "Jump Height 6",
+    "requires": "|Has Triple Jump| and |Has Air Spin|"
+  },
+  {
+    "name": "Jump Height 5",
+    "requires": "|Jump Height 6| or |Has Triple Jump| or (|Has Air Spin| and |Can Back or Sideflip|)"
+  },
+  {
+    "name": "Jump Height 4",
+    "requires": "|Jump Height 5| or (|Has Air Spin| and |Has Double Jump|)"
+  },
+  {
+    "name": "Jump Height 3",
+    "requires": "|Jump Height 4| or |Can Back or Sideflip| or |Has Air Spin|"
+  },
+  {
+    "name": "Jump Height 2",
+    "requires": "|Jump Height 3| or |Has Double Jump|"
+  },
+  {
+    "name": "Narrow Jump 3",
+    "requires": "|Can Back or Sideflip| or |Has Air Spin|"
+  },
+  {
+    "name": "Narrow Jump 5",
+    "requires": "|Can Back or Sideflip| and |Has Air Spin|"
+  },
+  {
+    "name": "Can Break Crates",
+    "requires": "|Has Ground Spin| or |Has Ground Pound|"
+  },
+  {
+    "name": "Freezeflame P - Can Get Pillar Coin",
+    "requires": "|Narrow Jump 5| and (|Has Air Spin| or (|Has Long Jump| and {hard_logic()}) or (|Has Ice| and |Jump Height 2|))",
+    "region": "Freezeflame P - Mountain Base"
+  },
+  {
+    "name": "Gold Leaf 1 - Stumps Pull Star Chip",
+    "requires": "|Has Ground Pound| or |Jump Height 6| or (|Has Sideflip| and |Has Air Spin|) or |Bee Crystals|",
+    "region": "Gold Leaf 1 - Start"
+  },
+  {
+    "name": "Gold Leaf 1 - Piranha Plants Pull Star Chip",
+    "requires": "",
+    "region": "Gold Leaf 1 - Left Ledge"
+  },
+  {
+    "name": "Gold Leaf 1 - Spring Pull Star Chip",
+    "requires": "|Has Ground Pound| or |Has Air Spin|",
+    "region": "Gold Leaf 1 - Pond Ledge"
+  },
+  {
+    "name": "Gold Leaf 1 - Crate Pull Star Chip",
+    "requires": "|Can Break Crates|",
+    "region": "Gold Leaf 1 - Start"
+  },
+  {
+    "name": "Gold Leaf 3 - Left Ledge Bee Mushroom",
+    "requires": "(|Has Wall Jump| or |Jump Height 2|) and |Has Bee|"
+  },
+  {
+    "name": "Gold Leaf 3 - Can Reach Pond Ledge",
+    "requires": "",
+    "region": "Gold Leaf 3 - Pond Ledge"
+  },
+  {
+    "name": "Sea Slide 3 - Can Reach Center",
+    "requires": "",
+    "region": "Sea Slide 3 - Center Planet"
+  },
+  {
+    "name": "Sea Slide 3 - Can Reach Starshroom Silver",
+    "requires": "|Has Pull Stars|",
+    "region": "Sea Slide 3 - Red Starshroom"
+  },
+  {
+    "name": "Sea Slide 3 - Can Reach Tree Silver",
+    "requires": "",
+    "region": "Sea Slide 3 - Big Tree and Clouds"
+  }
+]
