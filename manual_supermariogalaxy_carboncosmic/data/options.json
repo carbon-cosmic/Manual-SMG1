@@ -181,6 +181,18 @@
       "default": true,
       "group": "Item Options"
     },
+    "normal_movement_toggle": {
+      "type": "Toggle",
+      "visibility": "none"
+    },
+    "progressive_movement_toggle": {
+      "type": "Toggle",
+      "visibility": "none"
+    },
+    "non_progressive_movement_toggle": {
+      "type": "Toggle",
+      "visibility": "none"
+    },
     "mechanic_randomization": {
       "description": [
         "Access to various different level mechanics will be randomized in the multiworld.",

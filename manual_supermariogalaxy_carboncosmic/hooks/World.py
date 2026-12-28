@@ -93,7 +93,7 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
     star_hunt_count = 0
     if world.options.goal == 2:
         star_hunt_count = world.options.star_hunt_star_count
-    # Finds the greatest of the Star Count options, then sets that many stars to be progressive. The rest are set to useful. -7 for the Grand Stars
+    # Finds the greatest of the Star Count options, then sets that many stars to be progressive. The rest are set to useful. -17 for the Grand Stars, Green Stars, and Hungry Luma stars
     progressive_star_count = max(
         [world.options.galaxy_reactor_star_count, world.options.grand_finale_star_count, star_hunt_count]) - 17
     if progressive_star_count >= 7:
@@ -150,32 +150,8 @@ def before_create_items_all(item_config: dict[str, int|dict], world: World, mult
 
 # The item pool before starting items are processed, in case you want to see the raw item pool at that stage
 def before_create_items_starting(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
-    new_pool = []
+    return item_pool
 
-    # Movement Randomization OFF → give all Moves
-    if not world.options.movement_randomization:
-        for item in item_pool:
-            if "Moves" in world.item_name_to_item[item.name].get("category", []):
-                multiworld.push_precollected(item)
-            else:
-                new_pool.append(item)
-    else:
-        new_pool = item_pool.copy()
-
-    item_pool = new_pool
-    new_pool = []
-
-    # Mechanic Randomization OFF → give all Mechanics
-    if not world.options.mechanic_randomization:
-        for item in item_pool:
-            if "Mechanics" in world.item_name_to_item[item.name].get("category", []):
-                multiworld.push_precollected(item)
-            else:
-                new_pool.append(item)
-    else:
-        new_pool = item_pool.copy()
-
-    return new_pool
 # The item pool after starting items are processed but before filler is added, in case you want to see the raw item pool at that stage
 def before_create_items_filler(item_pool: list, world: World, multiworld: MultiWorld, player: int) -> list:
     # Use this hook to remove items from the item pool

@@ -45,9 +45,7 @@
     "hidden": false
   },
   "Moves": {
-    "yaml_option": [
-      "movement_randomization"
-    ],
+    "yaml_option": [],
     "hidden": false
   },
   "Power-Ups": {

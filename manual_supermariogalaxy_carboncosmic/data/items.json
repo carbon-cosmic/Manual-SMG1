@@ -226,7 +226,8 @@
     "count": 1,
     "name": "Ground Pound",
     "category": [
-      "Moves"
+      "Moves",
+      "Normal Moves"
     ],
     "progression": true
   },
@@ -234,7 +235,8 @@
     "count": 1,
     "name": "Spin",
     "category": [
-      "Moves"
+      "Moves",
+      "Non-Progressive Moves"
     ],
     "progression": true
   },
@@ -242,7 +244,8 @@
     "count": 2,
     "name": "Progressive Spin",
     "category": [
-      "Moves"
+      "Moves",
+      "Progressive Moves"
     ],
     "progression": true
   },
@@ -258,7 +261,8 @@
     "count": 1,
     "name": "Wall Jump",
     "category": [
-      "Moves"
+      "Moves",
+      "Normal Moves"
     ],
     "progression": true
   },
@@ -266,7 +270,8 @@
     "count": 1,
     "name": "Backflip",
     "category": [
-      "Moves"
+      "Moves",
+      "Normal Moves"
     ],
     "progression": true
   },
@@ -274,7 +279,8 @@
     "count": 1,
     "name": "Sideflip",
     "category": [
-      "Moves"
+      "Moves",
+      "Normal Moves"
     ],
     "progression": true
   },
@@ -282,7 +288,8 @@
     "count": 1,
     "name": "Triple Jump",
     "category": [
-      "Moves"
+      "Moves",
+      "Non-Progressive Moves"
     ],
     "progression": true
   },
@@ -290,7 +297,8 @@
     "count": 2,
     "name": "Progressive Triple Jump",
     "category": [
-      "Moves"
+      "Moves",
+      "Progressive Moves"
     ],
     "progression": true
   },
@@ -378,7 +386,8 @@
     "count": 1,
     "name": "Long Jump",
     "category": [
-      "Moves"
+      "Moves",
+      "Normal Moves"
     ],
     "progression": true
   },

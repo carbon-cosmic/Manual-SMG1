@@ -21,7 +21,7 @@
   },
   {
     "name": "The Comet Observatory Refueled - Objective",
-    "requires": "{OptionCount(@Power and Grand Stars, star_hunt_star_count)}",
+    "requires": "{OptionCount(@Total Stars, star_hunt_star_count)}",
     "region": "Comet Observatory",
     "category": [
       "Rosalina's Observatory"
